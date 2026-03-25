@@ -1,0 +1,6 @@
+"sample_id","run_accession","forward_file","reverse_file","group","group4","group8","site","status","sex","sex_norm"
+"port-peri-m-001","SRR16547417","port-peri-m-001_R1.fastq.gz","port-peri-m-001_R2.fastq.gz","port-peri","port-peri","port-peri-m","port","peri","M","m"
+"port-peri-f-001","SRR16547418","port-peri-f-001_R1.fastq.gz","port-peri-f-001_R2.fastq.gz","port-peri","port-peri","port-peri-f","port","peri","F","f"
+"port-peri-m-002","SRR16547419","port-peri-m-002_R1.fastq.gz","port-peri-m-002_R2.fastq.gz","port-peri","port-peri","port-peri-m","port","peri","M","m"
+"port-peri-m-003","SRR16547420","port-peri-m-003_R1.fastq.gz","port-peri-m-003_R2.fastq.gz","port-peri","port-peri","port-peri-m","port","peri","M","m"
+"port-peri-f-002","SRR16547421","port-peri-f-002_R1.fastq.gz","port-peri-f-002_R2.fastq.gz","port-peri","port-peri","port-peri-f","port","peri","F","f"

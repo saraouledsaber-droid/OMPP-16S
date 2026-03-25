@@ -1,0 +1,41 @@
+{
+  "qiime2_image": "quay.io/qiime2/amplicon:2024.10",
+  "sra_image": "ncbi/sra-tools:3.0.7",
+  "fastqc_image": "quay.io/biocontainers/fastqc:0.11.9--0",
+  "multiqc_image": "quay.io/biocontainers/multiqc:1.14--pyhdfd78af_0",
+  "r_image": "bioconductor/bioconductor_docker:RELEASE_3_20",
+  "phred": 33,
+  "download": {
+    "compress_gzip": true,
+    "keep_sra_cache": false
+  },
+  "dada2": {
+    "trim_left_f": 0,
+    "trim_left_r": 0,
+    "trunc_len_f": 0,
+    "trunc_len_r": 0,
+    "max_ee_f": 2,
+    "max_ee_r": 2,
+    "trunc_q": 2,
+    "n_threads": 0
+  },
+  "taxonomy": {
+    "classifier_qza": "ref/classifier.qza"
+  },
+  "diversity": {
+    "sampling_depth": "auto",
+    "percentile_if_auto": 10
+  },
+  "filters": {
+    "exclude_mock": true
+  },
+  "auto_trim": {
+    "enabled": true,
+    "qmin": 20,
+    "metric": "LowerQuartile",
+    "across_samples_percentile": 20,
+    "min_overlap_bp": 25,
+    "expected_amplicon_bp": 510,
+    "max_read_len_hint": 301
+  }
+}
